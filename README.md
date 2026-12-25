@@ -1,5 +1,7 @@
 # API testing case study: bookings
 
+[![API tests](https://github.com/RosanAbuKwaik/booking-api-testing/actions/workflows/api-tests.yml/badge.svg)](https://github.com/RosanAbuKwaik/booking-api-testing/actions/workflows/api-tests.yml)
+
 **Can a guest trust what the API saved?** I tested [Restful Booker](https://github.com/mwinteringham/restful-booker), a hotel booking API made for practising testing, and documented 8 bugs.
 
 The three that would hurt a guest or a hotel most:
