@@ -1,0 +1,19 @@
+{
+  "name": "booking-api-testing",
+  "version": "1.0.0",
+  "private": true,
+  "description": "API testing case study on Restful Booker, a practice API",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node scripts/get-api.mjs && playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^22.20.8",
+    "typescript": "^5.9.3"
+  }
+}
